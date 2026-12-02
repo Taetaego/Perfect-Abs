@@ -5215,6 +5215,38 @@
       "carb": 0,
       "protein": 0,
       "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "스태어머신 4030steps 1시간",
+      "kcal": -662,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "식사",
+      "food": "보리라면 1봉 (평균 추정)",
+      "kcal": 495,
+      "carb": 75,
+      "protein": 10,
+      "fat": 17
+    },
+    {
+      "meal": "간식",
+      "food": "우유 600ml",
+      "kcal": 390,
+      "carb": 30,
+      "protein": 21,
+      "fat": 21
+    },
+    {
+      "meal": "간식",
+      "food": "프로틴 3kg 통 3스쿱 (1스쿱=50g 라벨 196kcal/단35g)",
+      "kcal": 588,
+      "carb": 30,
+      "protein": 105,
+      "fat": 5.1
     }
   ],
   "2026-11-28": [
