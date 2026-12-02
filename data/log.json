@@ -4995,6 +4995,70 @@
       "carb": 0,
       "protein": 0,
       "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "스태어머신 4030steps 1시간",
+      "kcal": -662,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "식사",
+      "food": "비빔밥 + 된장찌개 1인분 (외식 평균 추정 ±10%)",
+      "kcal": 785,
+      "carb": 110,
+      "protein": 30,
+      "fat": 25
+    },
+    {
+      "meal": "간식",
+      "food": "하루견과 1봉 (25g, 평균 추정)",
+      "kcal": 153,
+      "carb": 5,
+      "protein": 4,
+      "fat": 13
+    },
+    {
+      "meal": "간식",
+      "food": "프로틴 3kg 통 1스쿱 (1스쿱=50g 라벨 196kcal/단35g)",
+      "kcal": 196,
+      "carb": 10,
+      "protein": 35,
+      "fat": 1.7
+    },
+    {
+      "meal": "식사",
+      "food": "닭가슴살 (생) 330g",
+      "kcal": 356,
+      "carb": 0,
+      "protein": 77,
+      "fat": 4.4
+    },
+    {
+      "meal": "식사",
+      "food": "팽이버섯 400g",
+      "kcal": 148,
+      "carb": 31.2,
+      "protein": 10.8,
+      "fat": 1.2
+    },
+    {
+      "meal": "간식",
+      "food": "우유 200ml",
+      "kcal": 130,
+      "carb": 10,
+      "protein": 7,
+      "fat": 7
+    },
+    {
+      "meal": "간식",
+      "food": "프로틴 3kg 통 1스쿱 (1스쿱=50g 라벨 196kcal/단35g)",
+      "kcal": 196,
+      "carb": 10,
+      "protein": 35,
+      "fat": 1.7
     }
   ],
   "2026-11-27": [
