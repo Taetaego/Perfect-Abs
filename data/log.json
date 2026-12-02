@@ -4996,5 +4996,79 @@
       "protein": 0,
       "fat": 0
     }
+  ],
+  "2026-11-27": [
+    {
+      "meal": "운동",
+      "food": "스트레칭 8.8분 (분당 1.8kcal)",
+      "kcal": -16,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "힙 어덕션 2세트 (330lbs×14, 330lbs×10)",
+      "kcal": -27,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "시티드 레그 컬 3세트 (130lbs×13, 150lbs×9, 150lbs×6)",
+      "kcal": -30,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "레그 익스텐션 4세트 (225lbs×6, 210lbs×7, 210lbs×6, 210lbs×10)",
+      "kcal": -42,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "행잉 레그 레이즈 2세트 (맨몸×10, 맨몸×7)",
+      "kcal": -17,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "크로스바디 해머컬 3세트 (28kg×6, 28kg×6, 28kg×4)",
+      "kcal": -23,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "바이셉 컬 3세트 (28kg×4, 28kg×3, 20kg×6)",
+      "kcal": -23,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "싱글암 트라이셉 푸시다운 6세트 (20kg×7, 20kg×7, 20kg×6, 20kg×6, 20kg×6, 20kg×6)",
+      "kcal": -46,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "시티드 딥 머신 3세트 (130lbs×6, 130lbs×10, 150lbs×9)",
+      "kcal": -28,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    }
   ]
 }
