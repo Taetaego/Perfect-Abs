@@ -5357,6 +5357,86 @@
       "carb": 0,
       "protein": 58.3,
       "fat": 3.3
+    },
+    {
+      "meal": "운동",
+      "food": "스트레칭 7.16667분 (분당 1.8kcal)",
+      "kcal": -13,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "랫풀다운 5세트 (50kg×7, 50kg×6, 50kg×5, 50kg×5, 50kg×4)",
+      "kcal": -45,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "백익스텐션 2세트 (30kg×7, 30kg×8)",
+      "kcal": -19,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "싱글암 케이블 로우 6세트 (170lbs×8, 170lbs×8, 170lbs×7, 170lbs×7, 170lbs×6, 170lbs×6)",
+      "kcal": -62,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "체스트프레스 4세트 (110lbs×6, 110lbs×6, 90lbs×7, 90lbs×9)",
+      "kcal": -35,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "행잉 레그 레이즈 2세트 (맨몸×8, 맨몸×5)",
+      "kcal": -16,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "체스트 서포티드 T바 로우 2세트 (30kg×5, 30kg×7)",
+      "kcal": -16,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "오버헤드프레스 1세트 (12kg×8)",
+      "kcal": -8,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "레터럴 레이즈 2세트 (12kg×6, 12kg×6)",
+      "kcal": -15,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "리어델트 리버스 플라이 2세트 (12kg×4, 12kg×6)",
+      "kcal": -15,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
     }
   ],
   "2026-12-02": [
