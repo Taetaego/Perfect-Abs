@@ -5715,14 +5715,6 @@
       "carb": 33,
       "protein": 1,
       "fat": 0.3
-    },
-    {
-      "meal": "운동",
-      "food": "스테어머신 4030steps (4030 steps = 900kcal, steps 단위 비례 계산)",
-      "kcal": 900,
-      "carb": 0,
-      "protein": 0,
-      "fat": 0
     }
   ]
 }
