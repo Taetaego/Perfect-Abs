@@ -6263,6 +6263,54 @@
       "carb": 0,
       "protein": 0,
       "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "스트레칭 8분 (분당 1.8kcal)",
+      "kcal": -14,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "랫풀다운 4세트 (50kg×6, 45kg×6, 45kg×6, 45kg×6)",
+      "kcal": -36,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "백익스텐션 2세트 (20kg×13, 30kg×11)",
+      "kcal": -21,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "싱글암 케이블 로우 6세트 (170lbs×7, 170lbs×7, 170lbs×6, 170lbs×6, 170lbs×5, 170lbs×5)",
+      "kcal": -59,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "벤치프레스 5세트 (40kg×7, 40kg×7, 40kg×7, 40kg×5, 40kg×4)",
+      "kcal": -42,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "행잉 레그 레이즈 1세트 (맨몸×9)",
+      "kcal": -9,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
     }
   ]
 }
