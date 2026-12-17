@@ -6477,6 +6477,86 @@
       "carb": 0,
       "protein": 0,
       "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "스트레칭 8분 (분당 1.8kcal)",
+      "kcal": -14,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "랫풀다운 4세트 (50kg×10, 50kg×10, 50kg×7, 50kg×4)",
+      "kcal": -39,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "백익스텐션 2세트 (20kg×12, 20kg×11)",
+      "kcal": -20,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "싱글암 케이블 로우 6세트 (170lbs×7, 170lbs×7, 170lbs×6, 170lbs×6, 150lbs×7, 150lbs×7)",
+      "kcal": -60,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "벤치프레스 5세트 (40kg×8, 40kg×8, 40kg×9, 40kg×8, 40kg×8)",
+      "kcal": -44,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "행잉 레그 레이즈 2세트 (맨몸×7, 맨몸×5)",
+      "kcal": -16,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "체스트 서포티드 T바 로우 1세트 (20kg×7)",
+      "kcal": -8,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "오버헤드프레스 1세트 (12kg×7)",
+      "kcal": -8,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "레터럴 레이즈 1세트 (12kg×6)",
+      "kcal": -7,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    },
+    {
+      "meal": "운동",
+      "food": "리어델트 리버스 플라이 1세트 (12kg×5)",
+      "kcal": -7,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
     }
   ]
 }
