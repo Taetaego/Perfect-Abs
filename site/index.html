@@ -237,7 +237,7 @@ const dayObj = d => ({d:d.d, kcal:d.net, kGoal:d.goal, p:d.protein, c:d.carb, cG
 const avgObj = a => ({kcal:avg(a.map(x=>x.net)), kGoal:avg(a.map(x=>x.goal)), p:avg(a.map(x=>x.protein)), c:avg(a.map(x=>x.carb)), cGoal:avg(a.map(x=>x.carbGoal)), f:avg(a.map(x=>x.fat)), fGoal:avg(a.map(x=>x.fatGoal))});
 function statTiles(a, digits){
   const defi = a.reduce((s,x)=>s+(2200-x.net),0);
-  return `<div class="tiles3"><div class="card"><span>누적 적자</span><b>${defi>=0?'−':'+'}${fmt(Math.abs(defi))}</b></div><div class="card"><span>추정 감량</span><b>${(defi/7700).toFixed(digits)}kg</b></div><div class="card"><span>기록</span><b>${a.length}일</b></div></div>`;
+  return `<div class="tiles3"><div class="card"><span>누적 적자</span><b>${defi>=0?'−':'+'}${fmt(Math.abs(defi))}</b></div><div class="card"><span>추정 감량</span><b>${defi>=0?'−':'+'}${(Math.abs(defi)/7700).toFixed(digits)}kg</b></div><div class="card"><span>기록</span><b>${a.length}일</b></div></div>`;
 }
 
 // 세로 막대: 윗부분 둥근 막대, 흰 점선 = 그날 목표
