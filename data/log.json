@@ -6190,5 +6190,79 @@
       "protein": 4,
       "fat": 14
     }
+  ],
+  "2026-12-14": [
+    {
+      "meal": "식사",
+      "food": "공기밥 1공기",
+      "kcal": 313,
+      "carb": 69,
+      "protein": 5,
+      "fat": 1
+    },
+    {
+      "meal": "식사",
+      "food": "어묵국 1그릇 (추정)",
+      "kcal": 150,
+      "carb": 15,
+      "protein": 10,
+      "fat": 5
+    },
+    {
+      "meal": "식사",
+      "food": "계란 1개 (개당 약 55g, g는 껍질 포함 무게)",
+      "kcal": 75,
+      "carb": 0.4,
+      "protein": 6.5,
+      "fat": 5
+    },
+    {
+      "meal": "간식",
+      "food": "바나나 2개 (추정)",
+      "kcal": 200,
+      "carb": 52,
+      "protein": 2,
+      "fat": 1
+    },
+    {
+      "meal": "식사",
+      "food": "맥소반 면 1봉 114g (라벨 527kcal)",
+      "kcal": 527,
+      "carb": 76,
+      "protein": 13,
+      "fat": 19
+    },
+    {
+      "meal": "간식",
+      "food": "감 2개 (추정)",
+      "kcal": 150,
+      "carb": 39,
+      "protein": 1,
+      "fat": 0
+    },
+    {
+      "meal": "간식",
+      "food": "프로틴 3kg 통 1스쿱 (1스쿱=50g 라벨 196kcal/단35g)",
+      "kcal": 196,
+      "carb": 10,
+      "protein": 35,
+      "fat": 1.7
+    },
+    {
+      "meal": "간식",
+      "food": "프로틴 3kg 통 1스쿱 (1스쿱=50g 라벨 196kcal/단35g)",
+      "kcal": 196,
+      "carb": 10,
+      "protein": 35,
+      "fat": 1.7
+    },
+    {
+      "meal": "운동",
+      "food": "스테어머신 4030steps (기기 표시 4030 steps = 900kcal × 0.75 보정 = 소모 675kcal, steps 단위 비례)",
+      "kcal": -675,
+      "carb": 0,
+      "protein": 0,
+      "fat": 0
+    }
   ]
 }
